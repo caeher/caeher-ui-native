@@ -47,3 +47,7 @@ export {
   CardDescription,
   CardContent,
 } from "./components/card";
+export { Separator } from "./components/separator";
+export { Skeleton } from "./components/skeleton";
+export { Spinner } from "./components/spinner";
+export { Progress } from "./components/progress";

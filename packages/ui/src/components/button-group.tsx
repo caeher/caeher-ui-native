@@ -1,7 +1,7 @@
-/** RN: ButtonGroupSeparator usa View 1px + bg-input; sin Separator público (issue #43). */
 import type { ComponentProps } from "react";
 import { View } from "react-native";
 
+import { Separator } from "./separator";
 import { Slot, composeAsChild } from "../lib/compose";
 import { cn } from "../lib/utils";
 import { cva, type VariantProps } from "../lib/variants";
@@ -71,15 +71,10 @@ function ButtonGroupSeparator({
   orientation?: "horizontal" | "vertical";
 }) {
   return (
-    <View
+    <Separator
       data-slot="button-group-separator"
-      data-orientation={orientation}
-      importantForAccessibility="no-hide-descendants"
-      className={cn(
-        "relative m-0 self-stretch bg-input",
-        orientation === "vertical" ? "w-px" : "h-px w-full",
-        className,
-      )}
+      orientation={orientation}
+      className={cn("relative m-0 self-stretch bg-input", className)}
       {...props}
     />
   );

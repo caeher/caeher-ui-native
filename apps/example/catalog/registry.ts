@@ -1,6 +1,7 @@
 import { BadgeScreen } from "../screens/badge-screen";
 import { ButtonScreen } from "../screens/button-screen";
 import { CardScreen } from "../screens/card-screen";
+import { FeedbackScreen } from "../screens/feedback-screen";
 import { IconScreen } from "../screens/icon-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -66,7 +67,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     description:
       "Separador visual, marcadores de carga y barra de progreso determinada.",
     category: "Átomos",
-    status: "pending",
+    status: "ready",
+    Demo: FeedbackScreen,
   },
   {
     slug: "avatar",
