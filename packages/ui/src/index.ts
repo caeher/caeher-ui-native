@@ -287,3 +287,4 @@ export {
   DropdownMenuRadioGroup,
   DropdownMenuRadioItem,
 } from "./components/dropdown-menu";
+export { Toaster, toast } from "./components/toast";

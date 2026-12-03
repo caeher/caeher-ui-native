@@ -19,6 +19,7 @@ import { SelectScreen } from "../screens/select-screen";
 import { DisclosureScreen } from "../screens/disclosure-screen";
 import { DialogScreen } from "../screens/dialog-screen";
 import { DropdownMenuScreen } from "../screens/dropdown-menu-screen";
+import { ToastScreen } from "../screens/toast-screen";
 import { PopoverScreen } from "../screens/popover-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
@@ -401,7 +402,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Toast",
     description: "Notificaciones efímeras.",
     category: "Capas",
-    status: "pending",
+    status: "ready",
+    Demo: ToastScreen,
   },
   {
     slug: "command",
