@@ -31,6 +31,7 @@ import { CodeWindowScreen } from "../screens/code-window-screen";
 import { PresenceScreen } from "../screens/presence-screen";
 import { MarqueeScreen } from "../screens/marquee-screen";
 import { ChartScreen } from "../screens/chart-screen";
+import { AiConversationScreen } from "../screens/ai-conversation-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -500,7 +501,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "AiConversation",
     description: "Contenedor de chat con scroll automático y entrada fija.",
     category: "IA",
-    status: "pending",
+    status: "ready",
+    Demo: AiConversationScreen,
   },
   {
     slug: "ai-code-block",

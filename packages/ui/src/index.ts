@@ -357,3 +357,19 @@ export {
   type ChartConfig,
   type ChartPoint,
 } from "./components/chart";
+export {
+  AiConversation,
+  AiLoader,
+  AiMessage,
+  AiPromptInput,
+  AiSuggestions,
+  type AiConversationProps,
+  type AiLoaderProps,
+  type AiLoaderVariant,
+  type AiMessageProps,
+  type AiMessageRole,
+  type AiPromptInputProps,
+  type AiPromptInputStatus,
+  type AiSuggestionItem,
+  type AiSuggestionsProps,
+} from "./components/ai-conversation";
