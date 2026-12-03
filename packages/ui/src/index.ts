@@ -328,3 +328,11 @@ export {
   type EyebrowProps,
   type SectionHeadingProps,
 } from "./components/section-heading";
+export {
+  ProjectCard,
+  PrincipleCard,
+  SkillGroup,
+  type ProjectCardProps,
+  type PrincipleCardProps,
+  type SkillGroupProps,
+} from "./components/project-card";

@@ -26,6 +26,7 @@ import { ToastScreen } from "../screens/toast-screen";
 import { PopoverScreen } from "../screens/popover-screen";
 import { NavBarScreen } from "../screens/nav-bar-screen";
 import { LogoScreen } from "../screens/logo-screen";
+import { ProjectCardScreen } from "../screens/project-card-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -455,7 +456,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "ProjectCard",
     description: "Tarjeta de proyecto con número, tipo y etiquetas.",
     category: "Caeher",
-    status: "pending",
+    status: "ready",
+    Demo: ProjectCardScreen,
   },
   {
     slug: "code-window",
