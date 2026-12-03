@@ -7,7 +7,7 @@
     "apps/*"
   ],
   "scripts": {
-    "typecheck": "npm run typecheck --workspaces --if-present",
+    "typecheck": "npm run build -w @caeher/ui-native && npm run typecheck --workspaces --if-present",
     "lint": "eslint \"packages/ui/**/*.{ts,tsx}\" \"apps/example/**/*.{ts,tsx}\"",
     "example": "npm run start -w @caeher/example"
   },
