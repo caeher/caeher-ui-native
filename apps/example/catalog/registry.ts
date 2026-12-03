@@ -33,6 +33,7 @@ import { MarqueeScreen } from "../screens/marquee-screen";
 import { ChartScreen } from "../screens/chart-screen";
 import { AiConversationScreen } from "../screens/ai-conversation-screen";
 import { AiBlocksScreen } from "../screens/ai-blocks-screen";
+import { AiMetaScreen } from "../screens/ai-meta-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -512,6 +513,14 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     category: "IA",
     status: "ready",
     Demo: AiBlocksScreen,
+  },
+  {
+    slug: "ai-meta",
+    title: "Metadatos del mensaje",
+    description: "Fuentes, acciones, versiones, adjuntos, modelo y contexto.",
+    category: "IA",
+    status: "ready",
+    Demo: AiMetaScreen,
   },
   {
     slug: "ai-code-block",

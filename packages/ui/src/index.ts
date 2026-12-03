@@ -385,3 +385,21 @@ export {
   type AiPlanStep,
   type AiConfirmationProps,
 } from "./components/ai-blocks";
+export {
+  AiCitation,
+  AiSources,
+  AiActions,
+  AiBranch,
+  AiAttachment,
+  AiModelSelector,
+  AiContext,
+  type AiCitationProps,
+  type AiSource,
+  type AiSourcesProps,
+  type AiActionsProps,
+  type AiBranchProps,
+  type AiAttachmentProps,
+  type AiModel,
+  type AiModelSelectorProps,
+  type AiContextProps,
+} from "./components/ai-meta";
