@@ -1,0 +1,16 @@
+{
+  "name": "caeher-ui-native",
+  "private": true,
+  "version": "0.0.0",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "example": "npm run start -w @caeher/example"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
