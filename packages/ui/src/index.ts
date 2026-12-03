@@ -176,3 +176,10 @@ export {
   type DateFieldProps,
   type DateRangeFieldProps,
 } from "./components/date-field";
+export { RatingField, type RatingFieldProps } from "./components/rating-field";
+export { ColorField, type ColorFieldProps } from "./components/color-field";
+export {
+  FileField,
+  type FileFieldProps,
+  type PickedFile,
+} from "./components/file-field";

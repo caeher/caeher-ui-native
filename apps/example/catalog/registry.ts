@@ -14,6 +14,7 @@ import { SliderScreen } from "../screens/slider-screen";
 import { FieldScreen } from "../screens/field-screen";
 import { CompoundFieldsScreen } from "../screens/compound-fields-screen";
 import { CalendarScreen } from "../screens/calendar-screen";
+import { SpecialFieldsScreen } from "../screens/special-fields-screen";
 import { SelectScreen } from "../screens/select-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -277,6 +278,30 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     category: "Formularios",
     status: "ready",
     Demo: CalendarScreen,
+  },
+  {
+    slug: "rating",
+    title: "RatingField",
+    description: "Valoración por estrellas con opción de borrar.",
+    category: "Formularios",
+    status: "ready",
+    Demo: SpecialFieldsScreen,
+  },
+  {
+    slug: "color",
+    title: "ColorField",
+    description: "Muestra de color y valor hexadecimal editable.",
+    category: "Formularios",
+    status: "ready",
+    Demo: SpecialFieldsScreen,
+  },
+  {
+    slug: "file",
+    title: "FileField",
+    description: "Selector nativo de documentos con lista de archivos.",
+    category: "Formularios",
+    status: "ready",
+    Demo: SpecialFieldsScreen,
   },
   {
     slug: "tabs",
