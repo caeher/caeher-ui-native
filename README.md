@@ -6,9 +6,35 @@ Librería de componentes **React Native / Expo** del design system [Caeher](http
 - **Tema:** solo oscuro; tokens equivalentes a `theme.css` de `@caeher/ui`.
 - **Monorepo:** `packages/ui` (librería) y `apps/example` (catálogo en dispositivo).
 
+## Desarrollo local
+
+Requisitos: **Node.js 20+**, npm 10+.
+
+```bash
+# Desde la raíz del repo
+npm install
+npm run typecheck
+```
+
+App de ejemplo (catálogo en dispositivo):
+
+```bash
+npm run example
+# o: npm run start -w @caeher/example
+```
+
+Abre **Expo Go** (SDK 58) o un emulador con `a` / `i` en la terminal de Metro. La app usa tema oscuro, **NativeWind v5** (RC) y consume el paquete `@caeher/ui-native` vía workspaces.
+
+Validar bundles sin dispositivo (desde `apps/example`):
+
+```bash
+npx expo export --platform android
+npx expo export --platform ios
+```
+
 ## Estado
 
-El repositorio arranca con el [backlog de implementación](https://github.com/caeher/caeher-ui-native/issues) (**46 issues**, milestones **M0–M6**). No hay componentes publicados hasta cerrar los issues de **M0 Fundaciones**.
+Monorepo **Expo SDK 58** con `packages/ui` (stub) y `apps/example` (scaffold del catálogo). El resto del [backlog](https://github.com/caeher/caeher-ui-native/issues) (**46 issues**, milestones **M0–M6**) sigue abierto hasta cerrar **M0 Fundaciones**.
 
 | Milestone | Enfoque |
 | --- | --- |
