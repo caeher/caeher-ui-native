@@ -17,6 +17,7 @@ import { CalendarScreen } from "../screens/calendar-screen";
 import { SpecialFieldsScreen } from "../screens/special-fields-screen";
 import { SelectScreen } from "../screens/select-screen";
 import { DisclosureScreen } from "../screens/disclosure-screen";
+import { DialogScreen } from "../screens/dialog-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
 import type { CatalogCategory, CatalogEntry } from "./types";
@@ -333,7 +334,16 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Dialog",
     description: "Ventana modal para confirmaciones y formularios.",
     category: "Capas",
-    status: "pending",
+    status: "ready",
+    Demo: DialogScreen,
+  },
+  {
+    slug: "alert-dialog",
+    title: "AlertDialog",
+    description: "Confirmación modal que exige cancelar o confirmar.",
+    category: "Capas",
+    status: "ready",
+    Demo: DialogScreen,
   },
   {
     slug: "sheet",
