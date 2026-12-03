@@ -1,3 +1,4 @@
+import { BadgeScreen } from "../screens/badge-screen";
 import { ButtonScreen } from "../screens/button-screen";
 import { IconScreen } from "../screens/icon-screen";
 import { ThemeScreen } from "../screens/theme-screen";
@@ -47,7 +48,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Badge",
     description: "Etiquetas compactas para estados y metadatos.",
     category: "Átomos",
-    status: "pending",
+    status: "ready",
+    Demo: BadgeScreen,
   },
   {
     slug: "card",

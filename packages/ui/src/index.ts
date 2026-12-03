@@ -33,3 +33,8 @@ export {
   ButtonGroupText,
   buttonGroupVariants,
 } from "./components/button-group";
+export {
+  Badge,
+  badgeVariants,
+  type BadgeProps,
+} from "./components/badge";
