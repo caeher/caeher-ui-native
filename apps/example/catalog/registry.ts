@@ -25,6 +25,7 @@ import { CommandScreen } from "../screens/command-screen";
 import { ToastScreen } from "../screens/toast-screen";
 import { PopoverScreen } from "../screens/popover-screen";
 import { NavBarScreen } from "../screens/nav-bar-screen";
+import { LogoScreen } from "../screens/logo-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -446,7 +447,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Logo",
     description: "Isotipo, lockup y wordmark de Caeher.",
     category: "Caeher",
-    status: "pending",
+    status: "ready",
+    Demo: LogoScreen,
   },
   {
     slug: "project-card",

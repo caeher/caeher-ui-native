@@ -316,3 +316,15 @@ export {
   TableCaption,
 } from "./components/table";
 export { NavBar, type NavBarProps } from "./components/nav-bar";
+export {
+  Logo,
+  Wordmark,
+  type LogoProps,
+  type WordmarkProps,
+} from "./components/logo";
+export {
+  Eyebrow,
+  SectionHeading,
+  type EyebrowProps,
+  type SectionHeadingProps,
+} from "./components/section-heading";

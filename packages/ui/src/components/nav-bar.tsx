@@ -1,5 +1,6 @@
 import { useState, type ComponentProps, type ReactNode } from "react";
 import { Pressable, Text, View } from "react-native";
+import { Wordmark } from "./logo";
 import { Menu } from "lucide-react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
@@ -41,30 +42,7 @@ function DefaultBrand({
   name?: string | false;
   onBrandPress?: () => void;
 }) {
-  const content = (
-    <View className="flex-row items-center gap-2.5">
-      <Text className="font-mono text-2xl font-bold tracking-tight text-[#d7d5c7]">
-        ce_
-      </Text>
-      {name !== false ? (
-        <Text className="text-[15px] font-semibold text-foreground">{name}</Text>
-      ) : null}
-    </View>
-  );
-
-  if (onBrandPress) {
-    return (
-      <Pressable
-        accessibilityRole="button"
-        onPress={onBrandPress}
-        className="active:opacity-80"
-      >
-        {content}
-      </Pressable>
-    );
-  }
-
-  return content;
+  return <Wordmark name={name} onPress={onBrandPress} />;
 }
 
 function NavBar({
