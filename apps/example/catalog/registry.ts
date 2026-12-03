@@ -29,6 +29,7 @@ import { LogoScreen } from "../screens/logo-screen";
 import { ProjectCardScreen } from "../screens/project-card-screen";
 import { CodeWindowScreen } from "../screens/code-window-screen";
 import { PresenceScreen } from "../screens/presence-screen";
+import { MarqueeScreen } from "../screens/marquee-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -482,7 +483,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Marquee",
     description: "Cinta de elementos en desplazamiento continuo.",
     category: "Caeher",
-    status: "pending",
+    status: "ready",
+    Demo: MarqueeScreen,
   },
   {
     slug: "chart",
