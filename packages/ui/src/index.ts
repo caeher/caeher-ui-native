@@ -315,3 +315,4 @@ export {
   TableCell,
   TableCaption,
 } from "./components/table";
+export { NavBar, type NavBarProps } from "./components/nav-bar";
