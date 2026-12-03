@@ -8,6 +8,7 @@ import { ButtonScreen } from "../screens/button-screen";
 import { CardScreen } from "../screens/card-screen";
 import { FeedbackScreen } from "../screens/feedback-screen";
 import { IconScreen } from "../screens/icon-screen";
+import { TextControlsScreen } from "../screens/text-controls-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
 import type { CatalogCategory, CatalogEntry } from "./types";
@@ -121,21 +122,24 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Input",
     description: "Campo de texto de una línea.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: TextControlsScreen,
   },
   {
     slug: "textarea",
     title: "Textarea",
     description: "Campo de texto multilínea.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: TextControlsScreen,
   },
   {
     slug: "label",
     title: "Label",
     description: "Etiqueta accesible asociada a un control.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: TextControlsScreen,
   },
   {
     slug: "checkbox",

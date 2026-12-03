@@ -89,3 +89,6 @@ export {
   itemVariants,
 } from "./components/item";
 export { AspectRatio } from "./components/aspect-ratio";
+export { Input, type InputProps, type InputType } from "./components/input";
+export { Textarea, type TextareaProps } from "./components/textarea";
+export { Label, type LabelProps } from "./components/label";
