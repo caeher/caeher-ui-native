@@ -1,3 +1,4 @@
+import { AvatarScreen } from "../screens/avatar-screen";
 import { BadgeScreen } from "../screens/badge-screen";
 import { ButtonScreen } from "../screens/button-screen";
 import { CardScreen } from "../screens/card-screen";
@@ -76,7 +77,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     description:
       "Imagen de perfil con iniciales de respaldo, insignia y grupos.",
     category: "Átomos",
-    status: "pending",
+    status: "ready",
+    Demo: AvatarScreen,
   },
   {
     slug: "alert",

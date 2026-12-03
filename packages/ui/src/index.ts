@@ -51,3 +51,13 @@ export { Separator } from "./components/separator";
 export { Skeleton } from "./components/skeleton";
 export { Spinner } from "./components/spinner";
 export { Progress } from "./components/progress";
+export {
+  Avatar,
+  AvatarImage,
+  AvatarFallback,
+  AvatarBadge,
+  AvatarGroup,
+  AvatarGroupCount,
+  type AvatarSize,
+  type AvatarProps,
+} from "./components/avatar";
