@@ -298,3 +298,10 @@ export {
   CommandItem,
   CommandSeparator,
 } from "./components/command";
+export {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+  CarouselPrevious,
+  CarouselNext,
+} from "./components/carousel";

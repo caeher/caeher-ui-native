@@ -19,6 +19,7 @@ import { SelectScreen } from "../screens/select-screen";
 import { DisclosureScreen } from "../screens/disclosure-screen";
 import { DialogScreen } from "../screens/dialog-screen";
 import { DropdownMenuScreen } from "../screens/dropdown-menu-screen";
+import { CarouselScreen } from "../screens/carousel-screen";
 import { CommandScreen } from "../screens/command-screen";
 import { ToastScreen } from "../screens/toast-screen";
 import { PopoverScreen } from "../screens/popover-screen";
@@ -419,7 +420,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Carousel",
     description: "Carrusel deslizable.",
     category: "Capas",
-    status: "pending",
+    status: "ready",
+    Demo: CarouselScreen,
   },
   {
     slug: "table",
