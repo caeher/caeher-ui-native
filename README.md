@@ -46,7 +46,7 @@ npx expo export --platform ios
 
 ## Estado
 
-Monorepo **Expo SDK 58** con librería en `packages/ui` y catálogo en `apps/example`. Los milestones **[M0–M5](https://github.com/caeher/caeher-ui-native/issues)** están implementados en el repo. **[M6 Release](https://github.com/caeher/caeher-ui-native/milestone/7)** sigue abierto: [#37](https://github.com/caeher/caeher-ui-native/issues/37) (pantallas del catálogo), [#38](https://github.com/caeher/caeher-ui-native/issues/38) (publicación npm) y [#39](https://github.com/caeher/caeher-ui-native/issues/39) (alcance fuera de v1). El paquete **aún no** está publicado en npm.
+Monorepo **Expo SDK 58** con librería en `packages/ui` y catálogo en `apps/example`. Los milestones **[M0–M6](https://github.com/caeher/caeher-ui-native/issues)** están resueltos en el repo. `@caeher/ui-native` **0.1.0** está preparado para npm y **aún no** se ha publicado.
 
 | Milestone | Enfoque |
 | --- | --- |
