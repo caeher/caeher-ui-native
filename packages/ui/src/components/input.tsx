@@ -15,6 +15,8 @@ type InputProps = Omit<ComponentProps<typeof TextInput>, "editable"> & {
   type?: InputType;
   /** nativeID of the associated Label for accessibilityLabelledBy */
   labelledBy?: string;
+  /** Sin borde ni anillo; para filas con addons que comparten un solo marco. */
+  grouped?: boolean;
 };
 
 function keyboardPropsForType(type: InputType): Pick<
@@ -77,6 +79,7 @@ function Input({
   "aria-invalid": ariaInvalid,
   type = "text",
   labelledBy,
+  grouped = false,
   onFocus,
   onBlur,
   accessibilityState,
@@ -85,8 +88,52 @@ function Input({
 }: InputProps) {
   const [focused, setFocused] = useState(false);
   const invalid = !!ariaInvalid;
-  const showRing = focused || invalid;
+  const showRing = !grouped && (focused || invalid);
   const typeProps = keyboardPropsForType(type);
+
+  const textInput = (
+    <TextInput
+      data-slot="input"
+      className={cn(
+        grouped
+          ? "h-9 min-w-0 flex-1 border-0 bg-transparent px-3 text-base text-foreground"
+          : "h-9 w-full rounded-md border bg-input/30 px-3 text-base text-foreground",
+        !grouped &&
+          (invalid
+            ? "border-destructive"
+            : focused
+              ? "border-ring"
+              : "border-input"),
+        disabled && "opacity-50",
+        className,
+      )}
+      editable={!disabled}
+      accessibilityState={{
+        ...accessibilityState,
+        disabled: !!disabled,
+      }}
+      accessibilityLabelledBy={labelledBy}
+      placeholderTextColor={placeholderTextColor}
+      onFocus={(event) => {
+        setFocused(true);
+        onFocus?.(event);
+      }}
+      onBlur={(event) => {
+        setFocused(false);
+        onBlur?.(event);
+      }}
+      hitSlop={{
+        top: VERTICAL_HIT_SLOP,
+        bottom: VERTICAL_HIT_SLOP,
+      }}
+      {...typeProps}
+      {...props}
+    />
+  );
+
+  if (grouped) {
+    return <View className="min-w-0 flex-1">{textInput}</View>;
+  }
 
   return (
     <View
@@ -97,40 +144,7 @@ function Input({
         !invalid && focused && "bg-ring/50",
       )}
     >
-      <TextInput
-        data-slot="input"
-        className={cn(
-          "h-9 w-full rounded-md border bg-input/30 px-3 text-base text-foreground",
-          invalid
-            ? "border-destructive"
-            : focused
-              ? "border-ring"
-              : "border-input",
-          disabled && "opacity-50",
-          className,
-        )}
-        editable={!disabled}
-        accessibilityState={{
-          ...accessibilityState,
-          disabled: !!disabled,
-        }}
-        accessibilityLabelledBy={labelledBy}
-        placeholderTextColor={placeholderTextColor}
-        onFocus={(event) => {
-          setFocused(true);
-          onFocus?.(event);
-        }}
-        onBlur={(event) => {
-          setFocused(false);
-          onBlur?.(event);
-        }}
-        hitSlop={{
-          top: VERTICAL_HIT_SLOP,
-          bottom: VERTICAL_HIT_SLOP,
-        }}
-        {...typeProps}
-        {...props}
-      />
+      {textInput}
     </View>
   );
 }

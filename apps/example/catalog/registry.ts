@@ -12,6 +12,7 @@ import { ChoiceControlsScreen } from "../screens/choice-controls-screen";
 import { TextControlsScreen } from "../screens/text-controls-screen";
 import { SliderScreen } from "../screens/slider-screen";
 import { FieldScreen } from "../screens/field-screen";
+import { CompoundFieldsScreen } from "../screens/compound-fields-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
 import type { CatalogCategory, CatalogEntry } from "./types";
@@ -193,6 +194,39 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     category: "Formularios",
     status: "ready",
     Demo: FieldScreen,
+  },
+  {
+    slug: "text-field",
+    title: "TextField",
+    description:
+      "Campo de texto con variantes (correo, búsqueda, contraseña) y addons.",
+    category: "Formularios",
+    status: "ready",
+    Demo: CompoundFieldsScreen,
+  },
+  {
+    slug: "number-field",
+    title: "NumberField",
+    description: "Valor numérico con stepper, límites y prefijos.",
+    category: "Formularios",
+    status: "ready",
+    Demo: CompoundFieldsScreen,
+  },
+  {
+    slug: "textarea-field",
+    title: "TextareaField",
+    description: "Área de texto con contador de caracteres opcional.",
+    category: "Formularios",
+    status: "ready",
+    Demo: CompoundFieldsScreen,
+  },
+  {
+    slug: "otp-field",
+    title: "OTPField",
+    description: "Código de un solo uso con casillas y grupos.",
+    category: "Formularios",
+    status: "ready",
+    Demo: CompoundFieldsScreen,
   },
   {
     slug: "select",
