@@ -337,3 +337,14 @@ export {
   type SkillGroupProps,
 } from "./components/project-card";
 export { CodeWindow, type CodeWindowProps } from "./components/code-window";
+export { usePresence } from "./lib/use-presence";
+export {
+  Presence,
+  Reveal,
+  Stagger,
+  type PresenceProps,
+  type PresenceVariant,
+  type RevealProps,
+  type RevealVariant,
+  type StaggerProps,
+} from "./components/presence";

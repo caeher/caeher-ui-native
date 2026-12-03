@@ -28,6 +28,7 @@ import { NavBarScreen } from "../screens/nav-bar-screen";
 import { LogoScreen } from "../screens/logo-screen";
 import { ProjectCardScreen } from "../screens/project-card-screen";
 import { CodeWindowScreen } from "../screens/code-window-screen";
+import { PresenceScreen } from "../screens/presence-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -473,7 +474,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Presence",
     description: "Anima la entrada y salida de un elemento.",
     category: "Caeher",
-    status: "pending",
+    status: "ready",
+    Demo: PresenceScreen,
   },
   {
     slug: "marquee",
