@@ -13,6 +13,7 @@ import { TextControlsScreen } from "../screens/text-controls-screen";
 import { SliderScreen } from "../screens/slider-screen";
 import { FieldScreen } from "../screens/field-screen";
 import { CompoundFieldsScreen } from "../screens/compound-fields-screen";
+import { SelectScreen } from "../screens/select-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
 import type { CatalogCategory, CatalogEntry } from "./types";
@@ -233,7 +234,32 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Select",
     description: "Lista desplegable de opciones.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: SelectScreen,
+  },
+  {
+    slug: "combobox",
+    title: "Combobox",
+    description: "Selección única con búsqueda en hoja inferior.",
+    category: "Formularios",
+    status: "ready",
+    Demo: SelectScreen,
+  },
+  {
+    slug: "multi-select",
+    title: "MultiSelect",
+    description: "Selección múltiple con chips y búsqueda.",
+    category: "Formularios",
+    status: "ready",
+    Demo: SelectScreen,
+  },
+  {
+    slug: "tags",
+    title: "Tags",
+    description: "Etiquetas libres escritas por el usuario.",
+    category: "Formularios",
+    status: "ready",
+    Demo: SelectScreen,
   },
   {
     slug: "calendar",

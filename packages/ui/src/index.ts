@@ -151,3 +151,15 @@ export {
   type TextareaFieldProps,
 } from "./components/textarea-field";
 export { OTPField, type OTPFieldProps } from "./components/otp-field";
+export {
+  SelectField,
+  ComboboxField,
+  MultiSelectField,
+  type SelectOption,
+  type SelectOptionGroup,
+  type SelectFieldProps,
+  type ComboboxOption,
+  type ComboboxFieldProps,
+  type MultiSelectFieldProps,
+} from "./components/select-field";
+export { TagsField, type TagsFieldProps } from "./components/tags-field";
