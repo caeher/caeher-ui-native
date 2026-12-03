@@ -18,6 +18,7 @@ import { SpecialFieldsScreen } from "../screens/special-fields-screen";
 import { SelectScreen } from "../screens/select-screen";
 import { DisclosureScreen } from "../screens/disclosure-screen";
 import { DialogScreen } from "../screens/dialog-screen";
+import { PopoverScreen } from "../screens/popover-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -375,14 +376,16 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Popover",
     description: "Contenido flotante anclado a un disparador.",
     category: "Capas",
-    status: "pending",
+    status: "ready",
+    Demo: PopoverScreen,
   },
   {
     slug: "tooltip",
     title: "Tooltip",
-    description: "Ayuda contextual al pasar el cursor o enfocar.",
+    description: "Ayuda contextual al mantener pulsado.",
     category: "Capas",
-    status: "pending",
+    status: "ready",
+    Demo: PopoverScreen,
   },
   {
     slug: "dropdown-menu",
