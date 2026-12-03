@@ -108,3 +108,4 @@ export {
   type ToggleGroupItemProps,
   type ToggleGroupType,
 } from "./components/toggle-group";
+export { Slider, type SliderProps } from "./components/slider";

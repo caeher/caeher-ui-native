@@ -10,6 +10,7 @@ import { FeedbackScreen } from "../screens/feedback-screen";
 import { IconScreen } from "../screens/icon-screen";
 import { ChoiceControlsScreen } from "../screens/choice-controls-screen";
 import { TextControlsScreen } from "../screens/text-controls-screen";
+import { SliderScreen } from "../screens/slider-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
 import type { CatalogCategory, CatalogEntry } from "./types";
@@ -180,7 +181,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Slider",
     description: "Selección de un valor o rango arrastrando.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: SliderScreen,
   },
   {
     slug: "field",
