@@ -30,6 +30,7 @@ import { ProjectCardScreen } from "../screens/project-card-screen";
 import { CodeWindowScreen } from "../screens/code-window-screen";
 import { PresenceScreen } from "../screens/presence-screen";
 import { MarqueeScreen } from "../screens/marquee-screen";
+import { ChartScreen } from "../screens/chart-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -491,7 +492,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Chart",
     description: "Contenedor de gráficas con tokens del tema.",
     category: "Caeher",
-    status: "pending",
+    status: "ready",
+    Demo: ChartScreen,
   },
   {
     slug: "ai-conversation",

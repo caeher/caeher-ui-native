@@ -349,3 +349,11 @@ export {
   type StaggerProps,
 } from "./components/presence";
 export { Marquee, type MarqueeProps } from "./components/marquee";
+export {
+  ChartContainer,
+  AreaChart,
+  BarChart,
+  CHART_COLORS,
+  type ChartConfig,
+  type ChartPoint,
+} from "./components/chart";
