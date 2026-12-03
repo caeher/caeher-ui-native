@@ -288,3 +288,13 @@ export {
   DropdownMenuRadioItem,
 } from "./components/dropdown-menu";
 export { Toaster, toast } from "./components/toast";
+export {
+  Command,
+  CommandDialog,
+  CommandInput,
+  CommandList,
+  CommandEmpty,
+  CommandGroup,
+  CommandItem,
+  CommandSeparator,
+} from "./components/command";
