@@ -15,6 +15,7 @@ Requisitos: **Node.js 20+**, npm 10+.
 npm install
 npm run typecheck
 npm run lint
+node scripts/check-catalog-coverage.mjs
 ```
 
 ### Checks antes de merge

@@ -3,6 +3,7 @@ import {
   TableBody,
   TableCaption,
   TableCell,
+  TableFooter,
   TableHead,
   TableHeader,
   TableRow,
@@ -55,6 +56,13 @@ export function TableScreen() {
               </TableRow>
             ))}
           </TableBody>
+          <TableFooter>
+            <TableRow>
+              <TableCell>Total</TableCell>
+              <TableCell>—</TableCell>
+              <TableCell>{PORTFOLIO_ROWS.length} proyectos</TableCell>
+            </TableRow>
+          </TableFooter>
           <TableCaption>
             Muestra de proyectos del portafolio; sin ordenar, filtrar ni paginar.
           </TableCaption>

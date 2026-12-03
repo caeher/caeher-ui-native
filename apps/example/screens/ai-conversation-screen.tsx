@@ -1,5 +1,6 @@
 import {
   AiConversation,
+  AiLoader,
   AiMessage,
   AiPromptInput,
   AiSuggestions,
@@ -211,7 +212,10 @@ export function AiConversationScreen() {
             );
           })}
           {status === "streaming" && pendingReply ? (
-            <AiMessage role="assistant" thinking />
+            <>
+              <AiLoader variant="dots" label="Generando respuesta…" />
+              <AiMessage role="assistant" thinking />
+            </>
           ) : null}
         </AiConversation>
       </KeyboardAvoidingView>

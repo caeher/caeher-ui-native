@@ -6,6 +6,7 @@ import {
   SearchField,
   TextField,
   TextareaField,
+  UrlField,
 } from "@caeher/ui-native";
 import { ScrollView, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -31,6 +32,7 @@ export function CompoundFieldsScreen() {
           <TextField label="Nombre" placeholder="Tu nombre" hint="Como figura en tu documento." />
           <EmailField label="Correo" placeholder="tu@ejemplo.com" />
           <SearchField label="Buscar" placeholder="Buscar…" />
+          <UrlField label="Sitio web" placeholder="https://ejemplo.com" />
           <PasswordField label="Contraseña" placeholder="••••••••" />
           <EmailField
             label="Correo"

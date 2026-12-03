@@ -4,6 +4,7 @@ import {
   DropdownMenuCheckboxItem,
   DropdownMenuContent,
   DropdownMenuItem,
+  DropdownMenuLabel,
   DropdownMenuRadioGroup,
   DropdownMenuRadioItem,
   DropdownMenuSeparator,
@@ -38,6 +39,7 @@ export function DropdownMenuScreen() {
             <Button variant="outline">Acciones</Button>
           </DropdownMenuTrigger>
           <DropdownMenuContent>
+            <DropdownMenuLabel>Elemento</DropdownMenuLabel>
             <DropdownMenuItem onPress={() => undefined}>Editar</DropdownMenuItem>
             <DropdownMenuSeparator />
             <DropdownMenuItem destructive onPress={() => undefined}>

@@ -5,8 +5,11 @@ import {
   ItemActions,
   ItemContent,
   ItemDescription,
+  ItemFooter,
   ItemGroup,
+  ItemHeader,
   ItemMedia,
+  ItemSeparator,
   ItemTitle,
 } from "@caeher/ui-native";
 import { FileText } from "lucide-react-native";
@@ -36,6 +39,12 @@ export function ItemScreen() {
         </View>
 
         <ItemGroup className="gap-3">
+          <ItemHeader>
+            <Text className="text-xs font-medium uppercase tracking-wider text-muted-foreground">
+              Recientes
+            </Text>
+          </ItemHeader>
+
           <Item variant="outline">
             <ItemMedia variant="icon">
               <Icon icon={FileText} size="sm" />
@@ -52,7 +61,14 @@ export function ItemScreen() {
                 Abrir
               </Button>
             </ItemActions>
+            <ItemFooter>
+              <Text className="text-xs text-muted-foreground">
+                Modificado hace 2 horas
+              </Text>
+            </ItemFooter>
           </Item>
+
+          <ItemSeparator />
 
           <Item variant="outline">
             <ItemMedia variant="image">

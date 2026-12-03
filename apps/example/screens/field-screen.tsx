@@ -1,10 +1,15 @@
 import {
   Field,
+  FieldContent,
   FieldDescription,
   FieldError,
   FieldFrame,
   FieldGroup,
   FieldLabel,
+  FieldLegend,
+  FieldSeparator,
+  FieldSet,
+  FieldTitle,
   Input,
   useFieldControl,
 } from "@caeher/ui-native";
@@ -60,7 +65,9 @@ export function FieldScreen() {
           </Text>
         </View>
 
-        <FieldGroup>
+        <FieldSet>
+          <FieldLegend>Formulario de contacto</FieldLegend>
+          <FieldGroup>
           <Field>
             <FieldLabel nativeID="demo-field-email-label">Correo</FieldLabel>
             <Input
@@ -86,7 +93,19 @@ export function FieldScreen() {
 
           <EmailWithFrame />
           <EmailWithFrameError />
+
+          <FieldSeparator>o continúa con</FieldSeparator>
+
+          <Field orientation="horizontal">
+            <FieldContent>
+              <FieldTitle>Boletín mensual</FieldTitle>
+              <FieldDescription>
+                Resumen breve de novedades, sin correo promocional.
+              </FieldDescription>
+            </FieldContent>
+          </Field>
         </FieldGroup>
+        </FieldSet>
       </ScrollView>
     </SafeAreaView>
   );

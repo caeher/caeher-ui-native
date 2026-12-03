@@ -6,12 +6,16 @@ import {
   Drawer,
   DrawerClose,
   DrawerContent,
+  DrawerDescription,
+  DrawerFooter,
   DrawerHeader,
   DrawerTitle,
   DrawerTrigger,
   Sheet,
+  SheetClose,
   SheetContent,
   SheetDescription,
+  SheetFooter,
   SheetHeader,
   SheetTitle,
   SheetTrigger,
@@ -50,6 +54,11 @@ export function SheetScreen() {
                   el fondo o la X para cerrar.
                 </SheetDescription>
               </SheetHeader>
+              <SheetFooter className="flex-row justify-end gap-2">
+                <SheetClose asChild>
+                  <Button variant="outline">Cerrar</Button>
+                </SheetClose>
+              </SheetFooter>
             </SheetContent>
           </Sheet>
         </View>
@@ -63,6 +72,9 @@ export function SheetScreen() {
             <DrawerContent>
               <DrawerHeader>
                 <DrawerTitle>Navegación</DrawerTitle>
+                <DrawerDescription>
+                  Accesos rápidos del catálogo de ejemplo.
+                </DrawerDescription>
               </DrawerHeader>
               <View className="gap-0 px-2 pb-4">
                 <DrawerClose asChild>
@@ -81,6 +93,13 @@ export function SheetScreen() {
                   </Button>
                 </DrawerClose>
               </View>
+              <DrawerFooter>
+                <DrawerClose asChild>
+                  <Button variant="secondary" className="w-full">
+                    Cerrar menú
+                  </Button>
+                </DrawerClose>
+              </DrawerFooter>
             </DrawerContent>
           </Drawer>
         </View>
