@@ -34,6 +34,7 @@ import { ChartScreen } from "../screens/chart-screen";
 import { AiConversationScreen } from "../screens/ai-conversation-screen";
 import { AiBlocksScreen } from "../screens/ai-blocks-screen";
 import { AiMetaScreen } from "../screens/ai-meta-screen";
+import { AiCodeBlockScreen } from "../screens/ai-code-block-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -527,7 +528,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "AiCodeBlock",
     description: "Bloque de código con resaltado y copiar.",
     category: "IA",
-    status: "pending",
+    status: "ready",
+    Demo: AiCodeBlockScreen,
   },
 ];
 

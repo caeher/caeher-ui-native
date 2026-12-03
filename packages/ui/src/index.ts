@@ -386,6 +386,10 @@ export {
   type AiConfirmationProps,
 } from "./components/ai-blocks";
 export {
+  AiCodeBlock,
+  type AiCodeBlockProps,
+} from "./components/ai-code-block";
+export {
   AiCitation,
   AiSources,
   AiActions,
