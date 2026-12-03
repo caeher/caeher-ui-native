@@ -4,5 +4,7 @@
 
 @import "nativewind/theme";
 
+@import "@caeher/ui-native/theme.css";
+
 @source "../../packages/ui/src/**/*.tsx";
 @source "../../packages/ui/src/**/*.ts";

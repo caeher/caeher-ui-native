@@ -1,0 +1,114 @@
+/*
+ * Tokens Caeher (Tailwind v4 + NativeWind).
+ * Importar desde la app: @import "@caeher/ui-native/theme.css";
+ * Solo oscuro — mismos valores que @caeher/ui web (theme.css).
+ */
+
+:root {
+  color-scheme: dark;
+  --radius: 0.375rem; /* radius-card 6px */
+
+  --background: #141413;
+  --foreground: #f0efe9;
+  --card: #1b1b19;
+  --card-foreground: #f0efe9;
+  --popover: #20201e;
+  --popover-foreground: #f0efe9;
+  --primary: #f0efe9;
+  --primary-foreground: #171715;
+  --secondary: #282825;
+  --secondary-foreground: #e5e4dd;
+  --muted: #22221f;
+  --muted-foreground: #acaca3;
+  --accent: #30302c;
+  --accent-foreground: #f0efe9;
+  --destructive: #e7000b;
+  --border: #343430;
+  --input: #41413b;
+  --ring: #cba879;
+
+  --chart-1: #f54900;
+  --chart-2: #009689;
+  --chart-3: #104e64;
+  --chart-4: #ffb900;
+  --chart-5: #fe9a00;
+
+  --sidebar: #1b1b19;
+  --sidebar-foreground: #f0efe9;
+  --sidebar-primary: #f0efe9;
+  --sidebar-primary-foreground: #171715;
+  --sidebar-accent: #30302c;
+  --sidebar-accent-foreground: #f0efe9;
+  --sidebar-border: #343430;
+  --sidebar-ring: #cba879;
+
+  --border-card: #35352e;
+  --text-soft: #a6a69a;
+  --text-dim: #8d8d81;
+  --tag: #2a2a24;
+  --tag-foreground: #b6b6a8;
+  --surface-editor: #1d1d1a;
+  --success: #5fd0a0;
+  --warning: #ffb900;
+  --info: #7aa2d6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --color-border-card: var(--border-card);
+  --color-text-soft: var(--text-soft);
+  --color-text-dim: var(--text-dim);
+  --color-tag: var(--tag);
+  --color-tag-foreground: var(--tag-foreground);
+  --color-surface-editor: var(--surface-editor);
+  --color-gold: var(--ring);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-pill: 999px;
+
+  /*
+   * font-sans: en web es Arial; en nativo usamos la del sistema (NativeWind :root @media ios|android).
+   * font-mono: stack alineado con theme.css web.
+   */
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --tracking-display: -0.045em;
+  --ease-out-caeher: cubic-bezier(0, 0, 0.2, 1);
+}
