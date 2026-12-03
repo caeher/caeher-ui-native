@@ -16,6 +16,7 @@ import { CompoundFieldsScreen } from "../screens/compound-fields-screen";
 import { CalendarScreen } from "../screens/calendar-screen";
 import { SpecialFieldsScreen } from "../screens/special-fields-screen";
 import { SelectScreen } from "../screens/select-screen";
+import { DisclosureScreen } from "../screens/disclosure-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
 import type { CatalogCategory, CatalogEntry } from "./types";
@@ -308,14 +309,24 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Tabs",
     description: "Pestañas para alternar entre vistas relacionadas.",
     category: "Capas",
-    status: "pending",
+    status: "ready",
+    Demo: DisclosureScreen,
   },
   {
     slug: "accordion",
     title: "Accordion",
     description: "Secciones plegables apiladas verticalmente.",
     category: "Capas",
-    status: "pending",
+    status: "ready",
+    Demo: DisclosureScreen,
+  },
+  {
+    slug: "collapsible",
+    title: "Collapsible",
+    description: "Bloque expandible con disparador personalizable.",
+    category: "Capas",
+    status: "ready",
+    Demo: DisclosureScreen,
   },
   {
     slug: "dialog",
