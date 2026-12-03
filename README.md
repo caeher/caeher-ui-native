@@ -14,7 +14,18 @@ Requisitos: **Node.js 20+**, npm 10+.
 # Desde la raíz del repo
 npm install
 npm run typecheck
+npm run lint
 ```
+
+### Checks antes de merge
+
+En **pull requests** (y en cada push a `main`) corre el workflow de GitHub Actions **[CI](.github/workflows/ci.yml)**. Todos los jobs deben estar en verde antes de fusionar:
+
+| Job | Qué valida |
+| --- | --- |
+| **typecheck** | `npm run typecheck` en la raíz (workspaces `packages/ui` y `apps/example`) |
+| **lint** | `npm run lint` (ESLint sobre `packages/ui` y `apps/example`) |
+| **example export** | `npx expo export --platform android` y `npx expo export --platform ios` en `apps/example` (sin dispositivo ni secretos) |
 
 App de ejemplo (catálogo en dispositivo):
 
