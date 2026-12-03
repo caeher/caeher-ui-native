@@ -8,6 +8,7 @@ import { ButtonScreen } from "../screens/button-screen";
 import { CardScreen } from "../screens/card-screen";
 import { FeedbackScreen } from "../screens/feedback-screen";
 import { IconScreen } from "../screens/icon-screen";
+import { ChoiceControlsScreen } from "../screens/choice-controls-screen";
 import { TextControlsScreen } from "../screens/text-controls-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -146,14 +147,16 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Checkbox",
     description: "Casilla de verificación.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: ChoiceControlsScreen,
   },
   {
     slug: "switch",
     title: "Switch",
     description: "Interruptor de encendido / apagado.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: ChoiceControlsScreen,
   },
   {
     slug: "radio-group",
@@ -161,14 +164,16 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     description:
       "Opciones exclusivas donde solo una puede estar marcada.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: ChoiceControlsScreen,
   },
   {
     slug: "toggle",
     title: "Toggle",
     description: "Botón de dos estados (activado / desactivado).",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: ChoiceControlsScreen,
   },
   {
     slug: "slider",

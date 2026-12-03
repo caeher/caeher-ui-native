@@ -92,3 +92,19 @@ export { AspectRatio } from "./components/aspect-ratio";
 export { Input, type InputProps, type InputType } from "./components/input";
 export { Textarea, type TextareaProps } from "./components/textarea";
 export { Label, type LabelProps } from "./components/label";
+export { Checkbox, type CheckboxProps } from "./components/checkbox";
+export { Switch, type SwitchProps, type SwitchSize } from "./components/switch";
+export {
+  RadioGroup,
+  RadioGroupItem,
+  type RadioGroupProps,
+  type RadioGroupItemProps,
+} from "./components/radio-group";
+export { Toggle, toggleVariants, type ToggleProps } from "./components/toggle";
+export {
+  ToggleGroup,
+  ToggleGroupItem,
+  type ToggleGroupProps,
+  type ToggleGroupItemProps,
+  type ToggleGroupType,
+} from "./components/toggle-group";
