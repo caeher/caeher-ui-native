@@ -61,3 +61,9 @@ export {
   type AvatarSize,
   type AvatarProps,
 } from "./components/avatar";
+export {
+  Alert,
+  AlertTitle,
+  AlertDescription,
+  alertVariants,
+} from "./components/alert";

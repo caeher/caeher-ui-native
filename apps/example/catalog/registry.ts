@@ -1,3 +1,4 @@
+import { AlertScreen } from "../screens/alert-screen";
 import { AvatarScreen } from "../screens/avatar-screen";
 import { BadgeScreen } from "../screens/badge-screen";
 import { ButtonScreen } from "../screens/button-screen";
@@ -85,7 +86,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Alert",
     description: "Mensajes destacados de información, éxito, aviso o error.",
     category: "Átomos",
-    status: "pending",
+    status: "ready",
+    Demo: AlertScreen,
   },
   {
     slug: "empty",
