@@ -13,6 +13,7 @@ import { TextControlsScreen } from "../screens/text-controls-screen";
 import { SliderScreen } from "../screens/slider-screen";
 import { FieldScreen } from "../screens/field-screen";
 import { CompoundFieldsScreen } from "../screens/compound-fields-screen";
+import { CalendarScreen } from "../screens/calendar-screen";
 import { SelectScreen } from "../screens/select-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -266,7 +267,16 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Calendar",
     description: "Calendario para elegir fechas o rangos.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: CalendarScreen,
+  },
+  {
+    slug: "date-field",
+    title: "DateField",
+    description: "Campos de fecha y rango con hoja inferior.",
+    category: "Formularios",
+    status: "ready",
+    Demo: CalendarScreen,
   },
   {
     slug: "tabs",
