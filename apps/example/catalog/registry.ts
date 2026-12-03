@@ -1,5 +1,6 @@
 import { BadgeScreen } from "../screens/badge-screen";
 import { ButtonScreen } from "../screens/button-screen";
+import { CardScreen } from "../screens/card-screen";
 import { IconScreen } from "../screens/icon-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -56,7 +57,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Card",
     description: "Contenedor con cabecera, contenido y pie.",
     category: "Átomos",
-    status: "pending",
+    status: "ready",
+    Demo: CardScreen,
   },
   {
     slug: "separator-skeleton-spinner-progress",
