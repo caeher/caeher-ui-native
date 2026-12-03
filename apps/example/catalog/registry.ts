@@ -1,3 +1,4 @@
+import { ButtonScreen } from "../screens/button-screen";
 import { IconScreen } from "../screens/icon-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -38,7 +39,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Button",
     description: "Botón con variantes, tamaños y formas.",
     category: "Átomos",
-    status: "pending",
+    status: "ready",
+    Demo: ButtonScreen,
   },
   {
     slug: "badge",
