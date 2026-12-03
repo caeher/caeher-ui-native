@@ -169,6 +169,19 @@ Comparación con el [registro web](https://github.com/caeher/caeher-ui/blob/main
 | Marquee | Adaptado | [#30](https://github.com/caeher/caeher-ui-native/issues/30) | Cinta continua con pausa al mantener pulsado. |
 | Chart | Adaptado | [#31](https://github.com/caeher/caeher-ui-native/issues/31) | Gráficas area y bar en SVG; sin Recharts. |
 
+## Fuera de v1
+
+Decisiones de alcance documentadas en [#39](https://github.com/caeher/caeher-ui-native/issues/39). Sustitutos móviles cuando existen:
+
+- **Menubar.** Excluida la barra de menús de escritorio. En móvil la navegación es [NavBar](https://github.com/caeher/caeher-ui-native/issues/25); las acciones sueltas van en [DropdownMenu](https://github.com/caeher/caeher-ui-native/issues/20) o en el action sheet ([#18](https://github.com/caeher/caeher-ui-native/issues/18)). Issue: [#39](https://github.com/caeher/caeher-ui-native/issues/39).
+- **Resizable.** Excluidos los paneles que se redimensionan arrastrando con puntero. En teléfono el contenido va en columna; no hay sustituto de arrastre. Issue: [#39](https://github.com/caeher/caeher-ui-native/issues/39).
+- **HoverCard.** Excluido: en táctil no hay hover. La ayuda breve es el [Tooltip](https://github.com/caeher/caeher-ui-native/issues/19) con pulsación larga; el contenido anclado es [Popover](https://github.com/caeher/caeher-ui-native/issues/19) ([#19](https://github.com/caeher/caeher-ui-native/issues/19)). Issue: [#39](https://github.com/caeher/caeher-ui-native/issues/39).
+- **Kbd.** Excluido: no se dibujan atajos de teclado. Sin sustituto en v1. Issue: [#39](https://github.com/caeher/caeher-ui-native/issues/39).
+- **Sidebar de escritorio.** Excluida la barra lateral fija de escritorio. El panel lateral o inferior es [Sheet](https://github.com/caeher/caeher-ui-native/issues/18) o [Drawer](https://github.com/caeher/caeher-ui-native/issues/18) ([#18](https://github.com/caeher/caeher-ui-native/issues/18)). Issue: [#39](https://github.com/caeher/caeher-ui-native/issues/39).
+- **DataTable (TanStack).** Excluida: sin orden, filtro ni paginación. La tabla visual es [Table](https://github.com/caeher/caeher-ui-native/issues/24) ([#24](https://github.com/caeher/caeher-ui-native/issues/24)). Issue: [#39](https://github.com/caeher/caeher-ui-native/issues/39).
+- **Drag-and-drop.** Excluido reordenar arrastrando elementos. Sin sustituto en v1. Issue: [#39](https://github.com/caeher/caeher-ui-native/issues/39).
+- **Tema claro.** Excluido: solo existe el tema oscuro de los tokens ([#2](https://github.com/caeher/caeher-ui-native/issues/2)). Issue: [#39](https://github.com/caeher/caeher-ui-native/issues/39).
+
 ## Referencia web
 
 Documentación y catálogo de paridad: [caeher-ui](https://github.com/caeher/caeher-ui) · [docs](https://caeher.github.io/caeher-ui/)
