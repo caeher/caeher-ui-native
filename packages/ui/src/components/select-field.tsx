@@ -7,6 +7,7 @@ import {
   View,
   useWindowDimensions,
 } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Check, ChevronsUpDown, X } from "lucide-react-native";
 
 import { useControllableState } from "../lib/use-controllable-state";
@@ -109,6 +110,7 @@ function ChoiceSheet({
   children,
 }: ChoiceSheetProps) {
   const { height } = useWindowDimensions();
+  const insets = useSafeAreaInsets();
   const maxHeight = Math.round(height * 0.7);
 
   return (
@@ -127,8 +129,8 @@ function ChoiceSheet({
           accessibilityLabel="Cerrar"
         />
         <View
-          className="rounded-t-lg bg-popover pb-safe"
-          style={{ maxHeight }}
+          className="rounded-t-lg bg-popover"
+          style={{ maxHeight, paddingBottom: Math.max(insets.bottom, 12) }}
         >
           <View className="flex-row items-center justify-between border-b border-border px-4 py-3">
             <Text className="text-base font-semibold text-foreground">
