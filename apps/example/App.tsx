@@ -1,33 +1,30 @@
+import "./global.css";
+
 import { PACKAGE_NAME } from "@caeher/ui-native";
 import { StatusBar } from "expo-status-bar";
-import { StyleSheet, Text, View } from "react-native";
+import { Text, View } from "react-native";
+import { GestureHandlerRootView } from "react-native-gesture-handler";
+import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
 
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Caeher UI Native</Text>
-      <Text style={styles.package}>{PACKAGE_NAME}</Text>
-      <StatusBar style="light" />
-    </View>
+    <GestureHandlerRootView className="flex-1">
+      <SafeAreaProvider>
+        <SafeAreaView className="flex-1 items-center justify-center bg-zinc-950">
+          <View className="gap-2 px-6">
+            <Text className="text-center text-xl font-semibold text-zinc-50">
+              Caeher UI Native
+            </Text>
+            <Text className="text-center text-sm text-zinc-400">
+              Catálogo en dispositivo — scaffold listo
+            </Text>
+            <Text className="text-center font-mono text-xs text-zinc-500">
+              {PACKAGE_NAME}
+            </Text>
+          </View>
+          <StatusBar style="light" />
+        </SafeAreaView>
+      </SafeAreaProvider>
+    </GestureHandlerRootView>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    alignItems: "center",
-    justifyContent: "center",
-    backgroundColor: "#09090b",
-  },
-  title: {
-    color: "#fafafa",
-    fontSize: 20,
-    fontWeight: "600",
-  },
-  package: {
-    color: "#a1a1aa",
-    fontSize: 12,
-    marginTop: 8,
-    fontFamily: "monospace",
-  },
-});
