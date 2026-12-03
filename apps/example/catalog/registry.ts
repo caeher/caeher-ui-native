@@ -1,0 +1,339 @@
+import { IconScreen } from "../screens/icon-screen";
+import { ThemeScreen } from "../screens/theme-screen";
+import { TypographyScreen } from "../screens/typography-screen";
+import type { CatalogCategory, CatalogEntry } from "./types";
+import { CATALOG_CATEGORIES } from "./types";
+
+export { CATALOG_CATEGORIES };
+export type { CatalogCategory, CatalogEntry };
+export type { CatalogStatus } from "./types";
+
+export const CATALOG_ENTRIES: CatalogEntry[] = [
+  {
+    slug: "theme",
+    title: "Tema / colores",
+    description: "Paleta oscura, tokens semánticos y border radius.",
+    category: "Fundaciones",
+    status: "ready",
+    Demo: ThemeScreen,
+  },
+  {
+    slug: "icon",
+    title: "Icon",
+    description: "Iconos Lucide con tamaños xs, sm y lg.",
+    category: "Fundaciones",
+    status: "ready",
+    Demo: IconScreen,
+  },
+  {
+    slug: "typography",
+    title: "Typography",
+    description: "Escala tipográfica y componentes de caeher/typography.",
+    category: "Fundaciones",
+    status: "ready",
+    Demo: TypographyScreen,
+  },
+  {
+    slug: "button",
+    title: "Button",
+    description: "Botón con variantes, tamaños y formas.",
+    category: "Átomos",
+    status: "pending",
+  },
+  {
+    slug: "badge",
+    title: "Badge",
+    description: "Etiquetas compactas para estados y metadatos.",
+    category: "Átomos",
+    status: "pending",
+  },
+  {
+    slug: "card",
+    title: "Card",
+    description: "Contenedor con cabecera, contenido y pie.",
+    category: "Átomos",
+    status: "pending",
+  },
+  {
+    slug: "separator-skeleton-spinner-progress",
+    title: "Separator, Skeleton, Spinner, Progress",
+    description:
+      "Separador visual, marcadores de carga y barra de progreso determinada.",
+    category: "Átomos",
+    status: "pending",
+  },
+  {
+    slug: "avatar",
+    title: "Avatar",
+    description:
+      "Imagen de perfil con iniciales de respaldo, insignia y grupos.",
+    category: "Átomos",
+    status: "pending",
+  },
+  {
+    slug: "alert",
+    title: "Alert",
+    description: "Mensajes destacados de información, éxito, aviso o error.",
+    category: "Átomos",
+    status: "pending",
+  },
+  {
+    slug: "empty",
+    title: "Empty",
+    description: "Estado vacío con icono, texto y acciones.",
+    category: "Átomos",
+    status: "pending",
+  },
+  {
+    slug: "item",
+    title: "Item",
+    description: "Fila versátil con medios, contenido y acciones.",
+    category: "Átomos",
+    status: "pending",
+  },
+  {
+    slug: "aspect-ratio",
+    title: "AspectRatio",
+    description: "Mantiene una proporción fija para imágenes y vídeos.",
+    category: "Átomos",
+    status: "pending",
+  },
+  {
+    slug: "input",
+    title: "Input",
+    description: "Campo de texto de una línea.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "textarea",
+    title: "Textarea",
+    description: "Campo de texto multilínea.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "label",
+    title: "Label",
+    description: "Etiqueta accesible asociada a un control.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "checkbox",
+    title: "Checkbox",
+    description: "Casilla de verificación.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "switch",
+    title: "Switch",
+    description: "Interruptor de encendido / apagado.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "radio-group",
+    title: "RadioGroup",
+    description:
+      "Opciones exclusivas donde solo una puede estar marcada.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "toggle",
+    title: "Toggle",
+    description: "Botón de dos estados (activado / desactivado).",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "slider",
+    title: "Slider",
+    description: "Selección de un valor o rango arrastrando.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "field",
+    title: "Field",
+    description:
+      "Primitivas para componer campos: etiqueta, descripción, error y grupos.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "select",
+    title: "Select",
+    description: "Lista desplegable de opciones.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "calendar",
+    title: "Calendar",
+    description: "Calendario para elegir fechas o rangos.",
+    category: "Formularios",
+    status: "pending",
+  },
+  {
+    slug: "tabs",
+    title: "Tabs",
+    description: "Pestañas para alternar entre vistas relacionadas.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "accordion",
+    title: "Accordion",
+    description: "Secciones plegables apiladas verticalmente.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "dialog",
+    title: "Dialog",
+    description: "Ventana modal para confirmaciones y formularios.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "sheet",
+    title: "Sheet",
+    description: "Panel lateral modal que complementa la pantalla.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "popover",
+    title: "Popover",
+    description: "Contenido flotante anclado a un disparador.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "tooltip",
+    title: "Tooltip",
+    description: "Ayuda contextual al pasar el cursor o enfocar.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "dropdown-menu",
+    title: "DropdownMenu",
+    description: "Menú de acciones desplegable desde un botón.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "toast",
+    title: "Toast",
+    description: "Notificaciones efímeras.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "command",
+    title: "Command",
+    description: "Menú de comandos con búsqueda.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "carousel",
+    title: "Carousel",
+    description: "Carrusel deslizable.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "table",
+    title: "Table",
+    description: "Tabla semántica con estilos del sistema.",
+    category: "Capas",
+    status: "pending",
+  },
+  {
+    slug: "nav-bar",
+    title: "NavBar",
+    description: "Barra de navegación del portafolio.",
+    category: "Caeher",
+    status: "pending",
+  },
+  {
+    slug: "logo",
+    title: "Logo",
+    description: "Isotipo, lockup y wordmark de Caeher.",
+    category: "Caeher",
+    status: "pending",
+  },
+  {
+    slug: "project-card",
+    title: "ProjectCard",
+    description: "Tarjeta de proyecto con número, tipo y etiquetas.",
+    category: "Caeher",
+    status: "pending",
+  },
+  {
+    slug: "code-window",
+    title: "CodeWindow",
+    description: "Ventana de editor decorativa con pestañas y resaltado.",
+    category: "Caeher",
+    status: "pending",
+  },
+  {
+    slug: "presence",
+    title: "Presence",
+    description: "Anima la entrada y salida de un elemento.",
+    category: "Caeher",
+    status: "pending",
+  },
+  {
+    slug: "marquee",
+    title: "Marquee",
+    description: "Cinta de elementos en desplazamiento continuo.",
+    category: "Caeher",
+    status: "pending",
+  },
+  {
+    slug: "chart",
+    title: "Chart",
+    description: "Contenedor de gráficas con tokens del tema.",
+    category: "Caeher",
+    status: "pending",
+  },
+  {
+    slug: "ai-conversation",
+    title: "AiConversation",
+    description: "Contenedor de chat con scroll automático y entrada fija.",
+    category: "IA",
+    status: "pending",
+  },
+  {
+    slug: "ai-code-block",
+    title: "AiCodeBlock",
+    description: "Bloque de código con resaltado y copiar.",
+    category: "IA",
+    status: "pending",
+  },
+];
+
+const entriesBySlug = new Map(
+  CATALOG_ENTRIES.map((entry) => [entry.slug, entry] as const),
+);
+
+export function findCatalogEntry(slug: string | undefined): CatalogEntry | undefined {
+  if (!slug) return undefined;
+  return entriesBySlug.get(slug);
+}
+
+export function catalogEntriesByCategory(): {
+  category: CatalogCategory;
+  entries: CatalogEntry[];
+}[] {
+  return CATALOG_CATEGORIES.map((category) => ({
+    category,
+    entries: CATALOG_ENTRIES.filter((entry) => entry.category === category),
+  })).filter((group) => group.entries.length > 0);
+}

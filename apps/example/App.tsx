@@ -1,30 +1,35 @@
 import "./global.css";
 
-import { PACKAGE_NAME } from "@caeher/ui-native";
+import { JetBrainsMono_400Regular, useFonts } from "@expo-google-fonts/jetbrains-mono";
+import { NavigationContainer } from "@react-navigation/native";
 import { StatusBar } from "expo-status-bar";
-import { Text, View } from "react-native";
+import { VariableContextProvider } from "nativewind";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
-import { SafeAreaProvider, SafeAreaView } from "react-native-safe-area-context";
+import { SafeAreaProvider } from "react-native-safe-area-context";
+
+import { RootNavigator } from "./navigation/root-navigator";
+
+const MONO_FONT_FAMILY = "JetBrainsMono_400Regular";
 
 export default function App() {
+  const [fontsLoaded] = useFonts({
+    JetBrainsMono_400Regular,
+  });
+
+  if (!fontsLoaded) {
+    return null;
+  }
+
   return (
-    <GestureHandlerRootView className="flex-1">
-      <SafeAreaProvider>
-        <SafeAreaView className="flex-1 items-center justify-center bg-zinc-950">
-          <View className="gap-2 px-6">
-            <Text className="text-center text-xl font-semibold text-zinc-50">
-              Caeher UI Native
-            </Text>
-            <Text className="text-center text-sm text-zinc-400">
-              Catálogo en dispositivo — scaffold listo
-            </Text>
-            <Text className="text-center font-mono text-xs text-zinc-500">
-              {PACKAGE_NAME}
-            </Text>
-          </View>
+    <VariableContextProvider value={{ "--font-mono": MONO_FONT_FAMILY }}>
+      <GestureHandlerRootView className="flex-1">
+        <SafeAreaProvider>
+          <NavigationContainer>
+            <RootNavigator />
+          </NavigationContainer>
           <StatusBar style="light" />
-        </SafeAreaView>
-      </SafeAreaProvider>
-    </GestureHandlerRootView>
+        </SafeAreaProvider>
+      </GestureHandlerRootView>
+    </VariableContextProvider>
   );
 }
