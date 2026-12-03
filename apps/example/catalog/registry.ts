@@ -18,6 +18,7 @@ import { SpecialFieldsScreen } from "../screens/special-fields-screen";
 import { SelectScreen } from "../screens/select-screen";
 import { DisclosureScreen } from "../screens/disclosure-screen";
 import { DialogScreen } from "../screens/dialog-screen";
+import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
 import type { CatalogCategory, CatalogEntry } from "./types";
@@ -350,7 +351,24 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Sheet",
     description: "Panel lateral modal que complementa la pantalla.",
     category: "Capas",
-    status: "pending",
+    status: "ready",
+    Demo: SheetScreen,
+  },
+  {
+    slug: "drawer",
+    title: "Drawer",
+    description: "Panel inferior con agarre, sustituto del sidebar móvil.",
+    category: "Capas",
+    status: "ready",
+    Demo: SheetScreen,
+  },
+  {
+    slug: "action-sheet",
+    title: "Action sheet",
+    description: "Lista de acciones desde abajo; sustituto del menú contextual.",
+    category: "Capas",
+    status: "ready",
+    Demo: SheetScreen,
   },
   {
     slug: "popover",
