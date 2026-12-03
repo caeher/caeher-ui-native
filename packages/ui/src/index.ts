@@ -336,3 +336,4 @@ export {
   type PrincipleCardProps,
   type SkillGroupProps,
 } from "./components/project-card";
+export { CodeWindow, type CodeWindowProps } from "./components/code-window";
