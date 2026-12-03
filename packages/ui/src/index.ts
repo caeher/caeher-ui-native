@@ -373,3 +373,15 @@ export {
   type AiSuggestionItem,
   type AiSuggestionsProps,
 } from "./components/ai-conversation";
+export {
+  AiReasoning,
+  AiTool,
+  AiPlan,
+  AiConfirmation,
+  type AiReasoningProps,
+  type AiToolProps,
+  type ToolStatus,
+  type AiPlanProps,
+  type AiPlanStep,
+  type AiConfirmationProps,
+} from "./components/ai-blocks";

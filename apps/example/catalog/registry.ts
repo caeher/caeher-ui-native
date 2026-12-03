@@ -32,6 +32,7 @@ import { PresenceScreen } from "../screens/presence-screen";
 import { MarqueeScreen } from "../screens/marquee-screen";
 import { ChartScreen } from "../screens/chart-screen";
 import { AiConversationScreen } from "../screens/ai-conversation-screen";
+import { AiBlocksScreen } from "../screens/ai-blocks-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
@@ -503,6 +504,14 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     category: "IA",
     status: "ready",
     Demo: AiConversationScreen,
+  },
+  {
+    slug: "ai-blocks",
+    title: "Bloques de respuesta",
+    description: "Razonamiento, herramienta, plan y confirmación.",
+    category: "IA",
+    status: "ready",
+    Demo: AiBlocksScreen,
   },
   {
     slug: "ai-code-block",
