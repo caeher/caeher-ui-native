@@ -1,0 +1,622 @@
+[
+  {
+    "milestoneKey": "M0",
+    "labels": ["foundation"],
+    "title": "Scaffold del monorepo Expo",
+    "webRef": "N/A (infraestructura)",
+    "deps": [],
+    "acceptance": [
+      "Monorepo con `packages/ui` (export stub) y `apps/example` (Expo).",
+      "NativeWind, react-native-reanimated, react-native-gesture-handler y react-native-safe-area-context configurados.",
+      "`npm install` y typecheck exitosos en ambos paquetes.",
+      "README documenta cómo arrancar la app de ejemplo."
+    ],
+    "objective": "Base del monorepo para desarrollar y probar `@caeher/ui-native` en dispositivos."
+  },
+  {
+    "milestoneKey": "M0",
+    "labels": ["foundation"],
+    "title": "Tokens del tema Caeher (NativeWind)",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/styles/theme.css",
+    "deps": ["Scaffold del monorepo Expo"],
+    "acceptance": [
+      "Colores semánticos y extras Caeher (`border-card`, `text-soft`, `gold`, `success`, `warning`, `info`) coinciden con la web.",
+      "Radios (`sm`–`xl`, `pill`) y `--ease-out-caeher` disponibles en el tema.",
+      "Solo tema oscuro (`color-scheme: dark`).",
+      "Pantalla de ejemplo que muestra la paleta en iOS/Android."
+    ],
+    "objective": "Portar tokens de `theme.css` al tema NativeWind."
+  },
+  {
+    "milestoneKey": "M0",
+    "labels": ["foundation"],
+    "title": "Utilidades de estilo (cn, cva, composición, Icon)",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/lib/utils.ts",
+    "deps": ["Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "Export de `cn` con `clsx` + `tailwind-merge`.",
+      "Patrón de composición documentado (equivalente a `asChild` en web).",
+      "Componente `Icon` sobre `lucide-react-native` con tamaños alineados a la web."
+    ],
+    "objective": "Utilidades compartidas para todos los componentes."
+  },
+  {
+    "milestoneKey": "M0",
+    "labels": ["foundation", "component"],
+    "title": "Tipografía base",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/caeher/typography.tsx",
+    "deps": ["Utilidades de estilo (cn, cva, composición, Icon)"],
+    "acceptance": [
+      "Componentes `H1`–`H4`, `Lead`, `P`, `Muted`, `Small`, `Blockquote`, `InlineCode`, `List` exportados.",
+      "Escala tipográfica y tracking de display alineados a la web.",
+      "Mono vía `expo-font`; sans del sistema.",
+      "Pantalla en `apps/example` con la escala completa."
+    ],
+    "objective": "Tipografía del sistema como en `@caeher/ui`."
+  },
+  {
+    "milestoneKey": "M0",
+    "labels": ["foundation", "docs"],
+    "title": "Shell del catálogo (apps/example)",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/docs-app",
+    "deps": ["Scaffold del monorepo Expo", "Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "App oscura con safe area y navegación a pantallas de componente.",
+      "Lista de componentes extensible (registro local).",
+      "Placeholder por componente hasta que exista implementación."
+    ],
+    "objective": "Catálogo vivo en el dispositivo, equivalente al docs web."
+  },
+  {
+    "milestoneKey": "M0",
+    "labels": ["foundation", "docs"],
+    "title": "Convenciones de accesibilidad",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/docs-app/ACCESSIBILITY.md",
+    "deps": [],
+    "acceptance": [
+      "Documento `docs/accessibility.md` con checklist: rol, nombre accesible, estado, foco, contraste.",
+      "Mínimo 44×44pt de área táctil (o `hitSlop` documentado).",
+      "Integrado en plantilla de PR para issues de componentes."
+    ],
+    "objective": "Checklist obligatorio para el resto del backlog."
+  },
+  {
+    "milestoneKey": "M0",
+    "labels": ["foundation"],
+    "title": "CI: typecheck, lint y build de ejemplo",
+    "webRef": "N/A",
+    "deps": ["Scaffold del monorepo Expo"],
+    "acceptance": [
+      "Workflow en PR: typecheck y lint.",
+      "Job que valida que `apps/example` compila (prebuild o EAS sin secretos).",
+      "Estado requerido documentado en README."
+    ],
+    "objective": "Calidad mínima antes de merge."
+  },
+  {
+    "milestoneKey": "M1",
+    "labels": ["component"],
+    "title": "Button y ButtonGroup",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/button.tsx",
+    "deps": ["Utilidades de estilo (cn, cva, composición, Icon)", "Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "Variantes: default, primary, secondary, outline, ghost, destructive, link.",
+      "Tamaños: default, xs, sm, md, lg, icon, icon-xs, icon-sm, icon-lg.",
+      "Formas: pill (default), rounded.",
+      "Estados: pressed, disabled, invalid.",
+      "ButtonGroup agrupa botones relacionados.",
+      "Pantalla en catálogo; checklist a11y."
+    ],
+    "objective": "Paridad visual/API con Button web."
+  },
+  {
+    "milestoneKey": "M1",
+    "labels": ["component"],
+    "title": "Badge",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/badge.tsx",
+    "deps": ["Utilidades de estilo (cn, cva, composición, Icon)"],
+    "acceptance": [
+      "Variantes: default, secondary, outline, solid, gold, pill, mono, destructive (y ghost/link si aplica en web).",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Etiquetas compactas al estilo Caeher."
+  },
+  {
+    "milestoneKey": "M1",
+    "labels": ["component"],
+    "title": "Card",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/card.tsx",
+    "deps": ["Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "Card, CardHeader, CardTitle, CardDescription, CardContent, CardFooter.",
+      "Borde `#35352e` y radio 6px.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Contenedor principal de superficies."
+  },
+  {
+    "milestoneKey": "M1",
+    "labels": ["component"],
+    "title": "Separator, Skeleton, Spinner, Progress",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ui",
+    "deps": ["Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "Separator horizontal/vertical.",
+      "Skeleton con animación shimmer del tema.",
+      "Spinner y Progress con tokens semánticos.",
+      "Pantallas en catálogo."
+    ],
+    "objective": "Feedback y divisores básicos."
+  },
+  {
+    "milestoneKey": "M1",
+    "labels": ["component"],
+    "title": "Avatar",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/avatar.tsx",
+    "deps": ["Utilidades de estilo (cn, cva, composición, Icon)"],
+    "acceptance": [
+      "Imagen, fallback iniciales, AvatarGroup si existe en web.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Avatar con respaldo de iniciales."
+  },
+  {
+    "milestoneKey": "M1",
+    "labels": ["component"],
+    "title": "Alert",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/alert.tsx",
+    "deps": ["Utilidades de estilo (cn, cva, composición, Icon)"],
+    "acceptance": [
+      "Variantes: default, info, success, warning, destructive.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Mensajes destacados inline."
+  },
+  {
+    "milestoneKey": "M1",
+    "labels": ["component"],
+    "title": "Empty, Item, AspectRatio",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ui",
+    "deps": ["Card", "Button"],
+    "acceptance": [
+      "Empty con icono, texto y acciones.",
+      "Item: fila con media, contenido y acciones.",
+      "AspectRatio para imágenes.",
+      "Pantallas en catálogo."
+    ],
+    "objective": "Estados vacíos y filas versátiles."
+  },
+  {
+    "milestoneKey": "M2",
+    "labels": ["forms", "component"],
+    "title": "Input, Textarea, Label",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ui",
+    "deps": ["Utilidades de estilo (cn, cva, composición, Icon)", "Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "Alturas, bordes y colores alineados al input web.",
+      "Focus ring dorado; estado error/destructive.",
+      "Label accesible asociado al control.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Primitivas de texto."
+  },
+  {
+    "milestoneKey": "M2",
+    "labels": ["forms", "component"],
+    "title": "Checkbox, Switch, RadioGroup, Toggle, ToggleGroup",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ui",
+    "deps": ["Input, Textarea, Label"],
+    "acceptance": [
+      "Paridad visual con web; estados checked/disabled.",
+      "ToggleGroup selección única/múltiple.",
+      "Área táctil ≥44pt.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Controles booleanos y opciones."
+  },
+  {
+    "milestoneKey": "M2",
+    "labels": ["forms", "component"],
+    "title": "Slider",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/slider.tsx",
+    "deps": ["Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "Valor único y rango (si aplica en web).",
+      "Lectura accesible del valor.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Selección por arrastre."
+  },
+  {
+    "milestoneKey": "M2",
+    "labels": ["forms", "component"],
+    "title": "Field (marco label + descripción + error)",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/fields",
+    "deps": ["Input, Textarea, Label"],
+    "acceptance": [
+      "Primitivas FieldLabel, FieldDescription, FieldError, FieldGroup como en web.",
+      "Reutilizable por campos compuestos.",
+      "Documentación breve en README o docs/forms.md."
+    ],
+    "objective": "Marco común de formularios."
+  },
+  {
+    "milestoneKey": "M2",
+    "labels": ["forms", "component"],
+    "title": "TextField, NumberField, TextareaField, OTPField",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/fields",
+    "deps": ["Field (marco label + descripción + error)"],
+    "acceptance": [
+      "TextField: email, url, search, password.",
+      "NumberField: stepper, min/max, prefijo/sufijo.",
+      "TextareaField: contador de caracteres.",
+      "OTPField: casillas agrupadas.",
+      "Pantallas en catálogo."
+    ],
+    "objective": "Campos compuestos de alto nivel."
+  },
+  {
+    "milestoneKey": "M2",
+    "labels": ["forms", "component"],
+    "title": "Select, Combobox, MultiSelect, Tags",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ui",
+    "deps": ["Field (marco label + descripción + error)", "Popover"],
+    "acceptance": [
+      "Select en sheet o modal táctil.",
+      "Combobox con búsqueda.",
+      "MultiSelect con chips.",
+      "Tags: entrada libre de etiquetas.",
+      "Sin menús hover de escritorio.",
+      "Pantallas en catálogo."
+    ],
+    "objective": "Selección y etiquetas en móvil."
+  },
+  {
+    "milestoneKey": "M2",
+    "labels": ["forms", "component"],
+    "title": "Calendar y DateField",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/caeher/date-picker.tsx",
+    "deps": ["Field (marco label + descripción + error)"],
+    "acceptance": [
+      "Calendario con tokens del tema; fecha y rango.",
+      "DateField integrado con Field.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Selección de fechas."
+  },
+  {
+    "milestoneKey": "M2",
+    "labels": ["forms", "component"],
+    "title": "RatingField, ColorField, FileField",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/fields",
+    "deps": ["Field (marco label + descripción + error)"],
+    "acceptance": [
+      "RatingField: estrellas.",
+      "ColorField: muestra y hex.",
+      "FileField: picker nativo (sin drag-and-drop).",
+      "Pantallas en catálogo."
+    ],
+    "objective": "Campos especializados."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["overlay", "component"],
+    "title": "Tabs, Accordion, Collapsible",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ui",
+    "deps": ["Utilidades de estilo (cn, cva, composición, Icon)"],
+    "acceptance": [
+      "Paridad visual con web.",
+      "Accordion y Collapsible animados (reduced motion).",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Organización de contenido."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["overlay", "component"],
+    "title": "Dialog y AlertDialog",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ui",
+    "deps": ["Button", "Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "Modal con backdrop; trap de foco/accesibilidad.",
+      "AlertDialog: confirmar/cancelar.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Modales de confirmación y formulario."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["overlay", "component"],
+    "title": "Sheet, Drawer y action sheet (ContextMenu móvil)",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ui",
+    "deps": ["Dialog y AlertDialog"],
+    "acceptance": [
+      "Sheet desde borde inferior/lateral.",
+      "Drawer sustituye Sidebar móvil.",
+      "Action sheet sustituye ContextMenu.",
+      "Gestos de cierre.",
+      "Pantallas en catálogo."
+    ],
+    "objective": "Paneles y menús contextuales táctiles."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["overlay", "component"],
+    "title": "Popover y Tooltip",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ui",
+    "deps": ["Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "Popover anclado a disparador.",
+      "Tooltip vía pulsación larga (no hover).",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Contenido flotante en táctil."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["overlay", "component"],
+    "title": "DropdownMenu",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/dropdown-menu.tsx",
+    "deps": ["Popover"],
+    "acceptance": [
+      "Menú de acciones desde botón.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Menú desplegable."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["overlay", "component"],
+    "title": "Toast",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/sonner.tsx",
+    "deps": ["Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "API cercana a Sonner: title, description, success, error, promise.",
+      "Cola y auto-dismiss.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Notificaciones efímeras."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["overlay", "component"],
+    "title": "Command (hoja de búsqueda)",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/command.tsx",
+    "deps": ["Dialog y AlertDialog", "Input, Textarea, Label"],
+    "acceptance": [
+      "Lista filtrable en sheet/modal (sustituto de Ctrl+K).",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Paleta de comandos móvil."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["component"],
+    "title": "Carousel",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/carousel.tsx",
+    "deps": ["Utilidades de estilo (cn, cva, composición, Icon)"],
+    "acceptance": [
+      "Desplazamiento horizontal con gestos.",
+      "Controles opcionales.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Carrusel táctil."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["component"],
+    "title": "Table simple (sin DataTable)",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/table.tsx",
+    "deps": ["Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "Table, TableHeader, TableBody, TableRow, TableCell con estilos del tema.",
+      "Sin TanStack: sin sort/paginación de escritorio en v1.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Tabla semántica ligera."
+  },
+  {
+    "milestoneKey": "M3",
+    "labels": ["portfolio", "component"],
+    "title": "NavBar móvil",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/caeher",
+    "deps": ["Sheet, Drawer y action sheet (ContextMenu móvil)", "Button"],
+    "acceptance": [
+      "Safe area; menú en drawer.",
+      "Paridad visual con NavBar web.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Navegación principal en apps Caeher."
+  },
+  {
+    "milestoneKey": "M4",
+    "labels": ["portfolio", "component"],
+    "title": "Logo, Eyebrow, SectionHeading",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/caeher",
+    "deps": ["Tipografía base"],
+    "acceptance": [
+      "Logo: isotipo, lockup, wordmark.",
+      "Eyebrow con punto dorado opcional.",
+      "SectionHeading con eyebrow, título y nota.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Identidad y encabezados de sección."
+  },
+  {
+    "milestoneKey": "M4",
+    "labels": ["portfolio", "component"],
+    "title": "ProjectCard, PrincipleCard, SkillGroup",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/caeher",
+    "deps": ["Card", "Badge"],
+    "acceptance": [
+      "ProjectCard con número, tipo y tags.",
+      "PrincipleCard numerada.",
+      "SkillGroup bajo etiqueta.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Bloques de portafolio."
+  },
+  {
+    "milestoneKey": "M4",
+    "labels": ["portfolio", "component"],
+    "title": "CodeWindow",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/caeher",
+    "deps": ["Card", "Tabs, Accordion, Collapsible"],
+    "acceptance": [
+      "Pestañas y contenido mono.",
+      "Sin Shiki; decorativo/legible.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Ventana de editor decorativa."
+  },
+  {
+    "milestoneKey": "M4",
+    "labels": ["motion", "component"],
+    "title": "Presence, Reveal, Stagger",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/caeher/motion.tsx",
+    "deps": ["Scaffold del monorepo Expo"],
+    "acceptance": [
+      "Reanimated; entrada/salida como en web.",
+      "Respeta `prefers-reduced-motion`.",
+      "Hooks equivalentes a `usePresence` si aplica.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Animaciones de entrada."
+  },
+  {
+    "milestoneKey": "M4",
+    "labels": ["motion", "component"],
+    "title": "Marquee",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/caeher",
+    "deps": ["Presence, Reveal, Stagger"],
+    "acceptance": [
+      "Scroll continuo; pausa con reduced motion.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Cinta desplazable."
+  },
+  {
+    "milestoneKey": "M4",
+    "labels": ["charts", "component"],
+    "title": "Chart (area y bar)",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/src/components/ui/chart.tsx",
+    "deps": ["Tokens del tema Caeher (NativeWind)"],
+    "acceptance": [
+      "ChartContainer con `--chart-1`…`--chart-5`.",
+      "Gráficas area y bar con librería nativa (no recharts).",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Gráficas con tokens del tema."
+  },
+  {
+    "milestoneKey": "M5",
+    "labels": ["ai", "component"],
+    "title": "AiConversation, AiMessage, AiPromptInput, AiSuggestions, AiLoader",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ai",
+    "deps": ["Button", "Input, Textarea, Label", "Shell del catálogo (apps/example)"],
+    "acceptance": [
+      "Scroll al final; teclado y safe area.",
+      "Tipos de mensaje: user, assistant, system, error.",
+      "Prompt: enviar, parar, adjuntos hook.",
+      "Suggestions en chips; loaders del tema.",
+      "Sin SDK de modelo.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Bucle de chat básico."
+  },
+  {
+    "milestoneKey": "M5",
+    "labels": ["ai", "component"],
+    "title": "AiReasoning, AiTool, AiPlan, AiConfirmation",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ai",
+    "deps": ["AiConversation, AiMessage, AiPromptInput, AiSuggestions, AiLoader"],
+    "acceptance": [
+      "Reasoning plegable.",
+      "Tool con estado in/out.",
+      "Plan con progreso.",
+      "Confirmation antes de acción.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Bloques estructurados de respuesta IA."
+  },
+  {
+    "milestoneKey": "M5",
+    "labels": ["ai", "component"],
+    "title": "AiSources, AiActions, AiBranch, AiAttachment, AiModelSelector, AiContext",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ai",
+    "deps": ["AiConversation, AiMessage, AiPromptInput, AiSuggestions, AiLoader"],
+    "acceptance": [
+      "Sources/citas numeradas.",
+      "Actions: copiar, valorar, regenerar.",
+      "Branch entre versiones.",
+      "Attachment con progreso/error.",
+      "Model selector y contexto de tokens.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Metadatos y acciones de mensaje."
+  },
+  {
+    "milestoneKey": "M5",
+    "labels": ["ai", "component"],
+    "title": "AiCodeBlock",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/src/components/ai",
+    "deps": ["Button"],
+    "acceptance": [
+      "Bloque mono; copiar al portapapeles.",
+      "Sin Shiki en v1.",
+      "Pantalla en catálogo."
+    ],
+    "objective": "Código en respuestas IA."
+  },
+  {
+    "milestoneKey": "M6",
+    "labels": ["docs"],
+    "title": "Matriz de paridad con @caeher/ui",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/docs-app/src/lib/registry.ts",
+    "deps": [],
+    "acceptance": [
+      "Tabla en README: componente, estado (portado/adaptado/excluido), enlace al issue.",
+      "Sincronizada con registry web donde aplique."
+    ],
+    "objective": "Visibilidad del alcance v1."
+  },
+  {
+    "milestoneKey": "M6",
+    "labels": ["docs"],
+    "title": "Pantallas del catálogo para cada export",
+    "webRef": "https://github.com/caeher/caeher-ui/tree/main/docs-app",
+    "deps": ["Shell del catálogo (apps/example)"],
+    "acceptance": [
+      "Cada componente público de `packages/ui` tiene ruta en `apps/example`.",
+      "Checklist en issue de release o CI opcional."
+    ],
+    "objective": "Demos en dispositivo para todo lo exportado."
+  },
+  {
+    "milestoneKey": "M6",
+    "labels": ["foundation"],
+    "title": "Publicación npm @caeher/ui-native",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/package.json",
+    "deps": ["CI: typecheck, lint y build de ejemplo", "Matriz de paridad con @caeher/ui"],
+    "acceptance": [
+      "peerDependencies: react, react-native, expo (versiones documentadas).",
+      "`files`: dist; `prepack` con build y tests.",
+      "publishConfig access public.",
+      "Guía de instalación en README."
+    ],
+    "objective": "Paquete consumible desde apps Expo."
+  },
+  {
+    "milestoneKey": "M6",
+    "labels": ["wont-do", "docs"],
+    "title": "Fuera de v1: alcance explícito y sustitutos móviles",
+    "webRef": "https://github.com/caeher/caeher-ui/blob/main/docs-app/src/lib/registry.ts",
+    "deps": [],
+    "acceptance": [
+      "Documento o sección README: Menubar, Resizable, HoverCard, Kbd, Sidebar escritorio, DataTable TanStack, drag-and-drop, tema claro.",
+      "Cada ítem: excluido o sustituto (p. ej. Drawer por Sidebar).",
+      "Enlaces a issues wont-do si se crean derivados."
+    ],
+    "objective": "Evitar scope creep en v1."
+  }
+]
