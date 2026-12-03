@@ -11,6 +11,7 @@ import { IconScreen } from "../screens/icon-screen";
 import { ChoiceControlsScreen } from "../screens/choice-controls-screen";
 import { TextControlsScreen } from "../screens/text-controls-screen";
 import { SliderScreen } from "../screens/slider-screen";
+import { FieldScreen } from "../screens/field-screen";
 import { ThemeScreen } from "../screens/theme-screen";
 import { TypographyScreen } from "../screens/typography-screen";
 import type { CatalogCategory, CatalogEntry } from "./types";
@@ -190,7 +191,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     description:
       "Primitivas para componer campos: etiqueta, descripción, error y grupos.",
     category: "Formularios",
-    status: "pending",
+    status: "ready",
+    Demo: FieldScreen,
   },
   {
     slug: "select",
