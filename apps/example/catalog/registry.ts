@@ -1,4 +1,7 @@
 import { AlertScreen } from "../screens/alert-screen";
+import { AspectRatioScreen } from "../screens/aspect-ratio-screen";
+import { EmptyScreen } from "../screens/empty-screen";
+import { ItemScreen } from "../screens/item-screen";
 import { AvatarScreen } from "../screens/avatar-screen";
 import { BadgeScreen } from "../screens/badge-screen";
 import { ButtonScreen } from "../screens/button-screen";
@@ -94,21 +97,24 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "Empty",
     description: "Estado vacío con icono, texto y acciones.",
     category: "Átomos",
-    status: "pending",
+    status: "ready",
+    Demo: EmptyScreen,
   },
   {
     slug: "item",
     title: "Item",
     description: "Fila versátil con medios, contenido y acciones.",
     category: "Átomos",
-    status: "pending",
+    status: "ready",
+    Demo: ItemScreen,
   },
   {
     slug: "aspect-ratio",
     title: "AspectRatio",
     description: "Mantiene una proporción fija para imágenes y vídeos.",
     category: "Átomos",
-    status: "pending",
+    status: "ready",
+    Demo: AspectRatioScreen,
   },
   {
     slug: "input",
