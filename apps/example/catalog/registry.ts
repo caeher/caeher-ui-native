@@ -18,6 +18,7 @@ import { SpecialFieldsScreen } from "../screens/special-fields-screen";
 import { SelectScreen } from "../screens/select-screen";
 import { DisclosureScreen } from "../screens/disclosure-screen";
 import { DialogScreen } from "../screens/dialog-screen";
+import { DropdownMenuScreen } from "../screens/dropdown-menu-screen";
 import { PopoverScreen } from "../screens/popover-screen";
 import { SheetScreen } from "../screens/sheet-screen";
 import { ThemeScreen } from "../screens/theme-screen";
@@ -392,7 +393,8 @@ export const CATALOG_ENTRIES: CatalogEntry[] = [
     title: "DropdownMenu",
     description: "Menú de acciones desplegable desde un botón.",
     category: "Capas",
-    status: "pending",
+    status: "ready",
+    Demo: DropdownMenuScreen,
   },
   {
     slug: "toast",
